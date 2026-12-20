@@ -9,12 +9,24 @@ Mod terjemahan Bahasa Indonesia buatan penggemar untuk *Drunken Goddess Reflux*.
     <td width="50%" align="center">
       <img src="screenshots/01-title-screen.png" alt="Menu utama Drunken Goddess Reflux dalam Bahasa Indonesia" width="100%" />
       <br />
-      <sub>Menu utama dan navigasi dalam Bahasa Indonesia.</sub>
+      <sub>Menu utama dengan tombol Panduan Streaming dan navigasi Bahasa Indonesia.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="screenshots/02-dialogue-natural.png" alt="Contoh dialog karakter dalam Bahasa Indonesia" width="100%" />
+      <img src="screenshots/02-bar-dialogue.png" alt="Obrolan bar dalam Bahasa Indonesia" width="100%" />
       <br />
-      <sub>Dialog karakter memakai gaya percakapan santai sesuai suasana adegan.</sub>
+      <sub>Obrolan bar: "Nuangin minuman bikin gelas makin berat, tapi meminumnya bikin hati makin ringan."</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/03-battle-round.png" alt="Dialog ronde permainan dalam Bahasa Indonesia" width="100%" />
+      <br />
+      <sub>Dialog ronde: "Hihi. Lagi pengen ngelakuin itu bareng aku?"</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/04-scoreboard.png" alt="Papan skor dan reaksi karakter dalam Bahasa Indonesia" width="100%" />
+      <br />
+      <sub>Papan skor (FEMME vs KAMU) dan reaksi: "Ooh, panasnya enak banget!"</sub>
     </td>
   </tr>
 </table>
