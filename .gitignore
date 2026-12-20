@@ -1,0 +1,10 @@
+# Working / temporary artifacts
+unpacked/
+mod_stage/
+json_en/
+temp/
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
